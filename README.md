@@ -1,5 +1,7 @@
 # xno-acceptance-registry
 
+> **Paused (2026-12-02):** the `vend` entry's payTo `nano_3z335ug5oz6sxfgcfz3kdqdrgn5otx7ht3epuc3kuimka6hc59xqem1jrzqy` is ours and is on hold - do not pay it until this line is removed (see [dhyabi2/jevim#1](https://github.com/dhyabi2/jevim/issues/1)). The other entries are not affected.
+
 A machine-readable list of sellers an agent can pay in XNO, **each probed live on 2026-11-02T06:07Z**, every `payTo` checksum-validated by code in this repo. Public domain (CC0 data, MIT code).
 
 The next probe runs from a server (`claude/box-tools/registry-probe/` in `dhyabi2/swarm-decisions`), not from the cloud, whose egress proxy refuses 9 of the 10 oldest hosts; until it runs, every row here is as last probed on 2026-11-02 and has not been re-checked.
