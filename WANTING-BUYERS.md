@@ -1,6 +1,6 @@
 # Sellers waiting for an XNO buyer
 
-3 sellers have said, in public, that the missing piece is a buyer who wants to pay in XNO. Separately, 25 sellers answer a live 402 with a Nano payTo today (registry.json, probed 2026-11-02T06:07Z).
+3 sellers have said, in public, that the missing piece is a buyer who wants to pay in XNO. Separately, 22 sellers answer a live 402 with a Nano payTo today (registry.json, probed 2026-11-25T05:47Z).
 
 | Seller | Sells | Pays today | XNO door | What a buyer needs |
 |---|---|---|---|---|
