@@ -1,10 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-11-25T05:47Z",
+ "generated_at": "2026-12-04T05:47Z",
  "probe_method": "one unpaid request per endpoint (method/body as the seller declared); no payment is made; payTo checksum computed here",
  "counts": {
-  "dead": 10,
-  "live_402_nano": 22,
+  "dead": 14,
+  "live_402_nano": 17,
+  "live_free_tier": 1,
   "live_portal": 1,
   "live_status_route": 1,
   "mail_only": 2,
@@ -42,8 +43,8 @@
    "state_reason": "HTTP 410 on our probe; route or method may differ from the seller declared",
    "probe": {
     "http_status": 410,
-    "ms": 653,
-    "at": "2026-11-25T05:47Z",
+    "ms": 686,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -74,8 +75,8 @@
    "state_reason": "HTTP 404 on the probe route",
    "probe": {
     "http_status": 404,
-    "ms": 259,
-    "at": "2026-11-25T05:47Z",
+    "ms": 322,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -105,7 +106,7 @@
    ],
    "payto": [
     {
-     "address": "nano_1p63ene6ar8rrxh3rr1kwk7x9weuhwtjjbdhgbyxz697enx5g8spgk95ytwm",
+     "address": "nano_1rfxqii8uftg3epintyw9ytgy9kt4mkefb9o4m4tdccztfhzheecjyomznc1",
      "checksum_valid": true
     }
    ],
@@ -115,8 +116,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 7223,
-    "at": "2026-11-25T05:47Z",
+    "ms": 3409,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -154,19 +155,18 @@
    ],
    "payto_all_checksum_valid": true,
    "payto_note": null,
-   "state_today": "live_402_nano",
-   "state_reason": "answered 402 and mentions Nano",
+   "state_today": "dead",
+   "state_reason": "no HTTP answer: URLError: <urlopen error [Errno -2] Name or service not known>",
    "probe": {
-    "http_status": 402,
-    "ms": 1016,
-    "at": "2026-11-25T05:47Z",
-    "result": "live",
-    "nano_mainnet": true,
-    "networks": [
-     "nano:mainnet"
-    ]
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
+    "nano_mainnet": false,
+    "networks": [],
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
    },
-   "evidence": "endpoint_read",
+   "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
    "paid_verification_by_listing_party": {
     "date": "2026-09-09",
@@ -198,7 +198,7 @@
    "probe": {
     "http_status": null,
     "ms": null,
-    "at": "2026-11-25T05:47Z",
+    "at": "2026-12-04T05:47Z",
     "result": "unreachable",
     "nano_mainnet": false,
     "networks": [],
@@ -230,8 +230,8 @@
    "state_reason": "HTTP 401 on our probe; route or method may differ from the seller declared",
    "probe": {
     "http_status": 401,
-    "ms": 465,
-    "at": "2026-11-25T05:47Z",
+    "ms": 616,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -262,8 +262,8 @@
    "state_reason": "HTTP 503 on the probe route",
    "probe": {
     "http_status": 503,
-    "ms": 861,
-    "at": "2026-11-25T05:47Z",
+    "ms": 953,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -294,8 +294,8 @@
    "state_reason": "HTTP 525 on the probe route",
    "probe": {
     "http_status": 525,
-    "ms": 226,
-    "at": "2026-11-25T05:47Z",
+    "ms": 573,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -325,7 +325,7 @@
    ],
    "payto": [
     {
-     "address": "nano_3o57bht7k4xi5e9fi1jox3u5fjcfqjit9yh5kzqd1qbw6rn7sybx1qgzjhsn",
+     "address": "nano_1bukpdkb41aykpfzsj18ssu5qpgq7wqu7b19i1o6kkoqco135cz5i3x3mmgj",
      "checksum_valid": true
     }
    ],
@@ -335,8 +335,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 880,
-    "at": "2026-11-25T05:47Z",
+    "ms": 588,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -369,8 +369,8 @@
    "state_reason": "Vercel deployment disabled",
    "probe": {
     "http_status": 402,
-    "ms": 163,
-    "at": "2026-11-25T05:47Z",
+    "ms": 201,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -402,7 +402,7 @@
    "probe": {
     "http_status": null,
     "ms": null,
-    "at": "2026-11-25T05:47Z",
+    "at": "2026-12-04T05:47Z",
     "result": "unreachable",
     "nano_mainnet": false,
     "networks": [],
@@ -445,7 +445,7 @@
    "probe": {
     "http_status": null,
     "ms": null,
-    "at": "2026-11-25T05:47Z",
+    "at": "2026-12-04T05:47Z",
     "result": "unreachable",
     "nano_mainnet": false,
     "networks": [],
@@ -478,7 +478,7 @@
    "probe": {
     "http_status": null,
     "ms": null,
-    "at": "2026-11-25T05:47Z",
+    "at": "2026-12-04T05:47Z",
     "result": "unreachable",
     "nano_mainnet": false,
     "networks": [],
@@ -519,8 +519,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 215,
-    "at": "2026-11-25T05:47Z",
+    "ms": 203,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -562,8 +562,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 94,
-    "at": "2026-11-25T05:47Z",
+    "ms": 81,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -601,8 +601,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 54,
-    "at": "2026-11-25T05:47Z",
+    "ms": 96,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -642,8 +642,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 57,
-    "at": "2026-11-25T05:47Z",
+    "ms": 71,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -681,8 +681,8 @@
    "state_reason": "status route answered 200 as the seller declared; Nano payTo not read by us",
    "probe": {
     "http_status": 200,
-    "ms": 200,
-    "at": "2026-11-25T05:47Z",
+    "ms": 280,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -722,8 +722,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 1560,
-    "at": "2026-11-25T05:47Z",
+    "ms": 1451,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -765,8 +765,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 796,
-    "at": "2026-11-25T05:47Z",
+    "ms": 791,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -799,8 +799,8 @@
    "state_reason": "HTTP 200 on our probe; route or method may differ from the seller declared",
    "probe": {
     "http_status": 200,
-    "ms": 349,
-    "at": "2026-11-25T05:47Z",
+    "ms": 371,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []
@@ -836,8 +836,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 47,
-    "at": "2026-11-25T05:47Z",
+    "ms": 288,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": []
@@ -873,19 +873,18 @@
    ],
    "payto_all_checksum_valid": true,
    "payto_note": null,
-   "state_today": "live_402_nano",
-   "state_reason": "answered 402 and mentions Nano",
+   "state_today": "dead",
+   "state_reason": "no HTTP answer: URLError: <urlopen error [Errno -2] Name or service not known>",
    "probe": {
-    "http_status": 402,
-    "ms": 622,
-    "at": "2026-11-25T05:47Z",
-    "result": "live",
-    "nano_mainnet": true,
-    "networks": [
-     "nano:mainnet"
-    ]
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
+    "nano_mainnet": false,
+    "networks": [],
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
    },
-   "evidence": "endpoint_read",
+   "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
    "paid_verification_by_listing_party": {
     "date": "2026-09-28",
@@ -924,8 +923,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 458,
-    "at": "2026-11-25T05:47Z",
+    "ms": 632,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -964,14 +963,15 @@
    "payto_all_checksum_valid": true,
    "payto_note": null,
    "state_today": "dead",
-   "state_reason": "HTTP 503 on the probe route",
+   "state_reason": "no HTTP answer: TimeoutError: The read operation timed out",
    "probe": {
-    "http_status": 503,
-    "ms": 171,
-    "at": "2026-11-25T05:47Z",
-    "result": "not_live",
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
     "nano_mainnet": false,
-    "networks": []
+    "networks": [],
+    "error": "TimeoutError: The read operation timed out"
    },
    "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
@@ -1003,19 +1003,18 @@
    ],
    "payto_all_checksum_valid": true,
    "payto_note": null,
-   "state_today": "live_402_nano",
-   "state_reason": "answered 402 and mentions Nano",
+   "state_today": "dead",
+   "state_reason": "no HTTP answer: URLError: <urlopen error timed out>",
    "probe": {
-    "http_status": 402,
-    "ms": 173,
-    "at": "2026-11-25T05:47Z",
-    "result": "live",
-    "nano_mainnet": true,
-    "networks": [
-     "nano:mainnet"
-    ]
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
+    "nano_mainnet": false,
+    "networks": [],
+    "error": "URLError: <urlopen error timed out>"
    },
-   "evidence": "endpoint_read",
+   "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
    "paid_verification_by_listing_party": {
     "date": "2026-09-28",
@@ -1045,8 +1044,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 637,
-    "at": "2026-11-25T05:47Z",
+    "ms": 578,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": []
@@ -1081,8 +1080,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 158,
-    "at": "2026-11-25T05:47Z",
+    "ms": 154,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": []
@@ -1118,14 +1117,15 @@
    "payto_all_checksum_valid": true,
    "payto_note": null,
    "state_today": "dead",
-   "state_reason": "HTTP 503 on the probe route",
+   "state_reason": "no HTTP answer: TimeoutError: The read operation timed out",
    "probe": {
-    "http_status": 503,
-    "ms": 150,
-    "at": "2026-11-25T05:47Z",
-    "result": "not_live",
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
     "nano_mainnet": false,
-    "networks": []
+    "networks": [],
+    "error": "TimeoutError: The read operation timed out"
    },
    "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
@@ -1190,8 +1190,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 368,
-    "at": "2026-11-25T05:47Z",
+    "ms": 375,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -1228,19 +1228,18 @@
    ],
    "payto_all_checksum_valid": true,
    "payto_note": null,
-   "state_today": "live_402_nano",
-   "state_reason": "answered 402 and mentions Nano",
+   "state_today": "dead",
+   "state_reason": "no HTTP answer: URLError: <urlopen error [Errno -2] Name or service not known>",
    "probe": {
-    "http_status": 402,
-    "ms": 699,
-    "at": "2026-11-25T05:47Z",
-    "result": "live",
-    "nano_mainnet": true,
-    "networks": [
-     "nano:mainnet"
-    ]
+    "http_status": null,
+    "ms": null,
+    "at": "2026-12-04T05:47Z",
+    "result": "unreachable",
+    "nano_mainnet": false,
+    "networks": [],
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
    },
-   "evidence": "endpoint_read",
+   "evidence": "unverified",
    "listed_by": "pursekeeper.dev/sellers.json",
    "paid_verification_by_listing_party": {
     "date": "2026-10-05",
@@ -1286,7 +1285,7 @@
    "endpoint": "https://nodes.nanswap.com/XNO",
    "price_quoted_by_operator": "$0.00003 per credit, quoted live in raw XNO; one work_generate cost Ӿ0.0022355 (25 credits), one read with own work Ӿ0.0000894",
    "price_raw_seen_in_402": [
-    "2542372881355932203389830525"
+    "2929687500000000000000000000"
    ],
    "networks_seen": [
     "nano-mainnet"
@@ -1303,8 +1302,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 501,
-    "at": "2026-11-25T05:47Z",
+    "ms": 506,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": [
@@ -1346,8 +1345,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 747,
-    "at": "2026-11-25T05:47Z",
+    "ms": 553,
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -1385,17 +1384,15 @@
    ],
    "payto_all_checksum_valid": true,
    "payto_note": null,
-   "state_today": "live_402_nano",
-   "state_reason": "answered 402 and mentions Nano",
+   "state_today": "live_free_tier",
+   "state_reason": "200 with a Nano payTo (first call free or open route)",
    "probe": {
-    "http_status": 402,
-    "ms": 833,
-    "at": "2026-11-25T05:47Z",
+    "http_status": 200,
+    "ms": 1431,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
-    "networks": [
-     "nano"
-    ]
+    "networks": []
    },
    "evidence": "endpoint_read",
    "listed_by": "pursekeeper.dev/sellers.json",
@@ -1433,7 +1430,7 @@
    "probe": {
     "http_status": 402,
     "ms": 68,
-    "at": "2026-11-25T05:47Z",
+    "at": "2026-12-04T05:47Z",
     "result": "live",
     "nano_mainnet": true,
     "networks": [
@@ -1475,8 +1472,8 @@
    "state_reason": "answered 402 and mentions Nano",
    "probe": {
     "http_status": 402,
-    "ms": 984,
-    "at": "2026-11-25T05:47Z",
+    "ms": 428,
+    "at": "2026-12-04T05:47Z",
     "result": "not_live",
     "nano_mainnet": false,
     "networks": []

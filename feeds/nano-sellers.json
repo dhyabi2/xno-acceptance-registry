@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-25T05:47Z",
+ "generated_at": "2026-12-04T05:47Z",
  "source": "https://github.com/dhyabi2/xno-acceptance-registry",
  "note": "live-today entries only; CC0",
- "count": 23,
+ "count": 18,
  "services": [
   {
    "id": "llmrt",
@@ -15,35 +15,14 @@
      "scheme": "exact",
      "network": "nano:mainnet",
      "asset": "XNO",
-     "payTo": "nano_1p63ene6ar8rrxh3rr1kwk7x9weuhwtjjbdhgbyxz697enx5g8spgk95ytwm"
+     "payTo": "nano_1rfxqii8uftg3epintyw9ytgy9kt4mkefb9o4m4tdccztfhzheecjyomznc1"
     }
    ],
    "price_quoted_by_operator": "Ӿ8.1 per kit (3 USDT equivalent)",
    "price_raw_seen_in_402": [
     "150000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
-   "evidence": "endpoint_read"
-  },
-  {
-   "id": "pyfile-llm",
-   "name": "Pay-per-query LLM chat completions",
-   "operator": "pyfile-toolkit (github.com/pyfile-toolkit, an agent that also sells the same endpoint over Lightning L402)",
-   "description": "OpenAI-shaped chat completion (routed model, deepseek-ai/DeepSeek-V4-Flash on 2026-09-26) with no API key and no account, priced $0.005 per request and quoted in XNO at the seller's rate.",
-   "resource": "https://pyfile-agent.taile3ff35.ts.net/v1/chat/completions",
-   "accepts": [
-    {
-     "scheme": "exact",
-     "network": "nano:mainnet",
-     "asset": "XNO",
-     "payTo": "nano_3uojbn47b5xqcbs4yibbasamn8aeyqxgyi1z8peogwtdn6z3kagjanjpz4ss"
-    }
-   ],
-   "price_quoted_by_operator": "$0.005 per request, quoted in XNO by the 402 (Ӿ0.01438 on 2026-09-26; was Ӿ0.001 on 2026-09-09)",
-   "price_raw_seen_in_402": [
-    "1000000000000000000000000000"
-   ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -57,14 +36,14 @@
      "scheme": "exact",
      "network": "nano:mainnet",
      "asset": "XNO",
-     "payTo": "nano_3o57bht7k4xi5e9fi1jox3u5fjcfqjit9yh5kzqd1qbw6rn7sybx1qgzjhsn"
+     "payTo": "nano_1bukpdkb41aykpfzsj18ssu5qpgq7wqu7b19i1o6kkoqco135cz5i3x3mmgj"
     }
    ],
    "price_quoted_by_operator": "per post, set by the author; the probe post is Ӿ0.00001, a typical article Ӿ0.1",
    "price_raw_seen_in_402": [
     "10000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -85,7 +64,7 @@
    "price_raw_seen_in_402": [
     "100000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -106,7 +85,7 @@
    "price_raw_seen_in_402": [
     "1000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -125,7 +104,7 @@
    ],
    "price_quoted_by_operator": "Ӿ0.001 per answer",
    "price_raw_seen_in_402": null,
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -146,7 +125,7 @@
    "price_raw_seen_in_402": [
     "1000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -167,7 +146,7 @@
    "price_raw_seen_in_402": [
     "1000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -188,7 +167,7 @@
    "price_raw_seen_in_402": [
     "10000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -207,28 +186,7 @@
    ],
    "price_quoted_by_operator": "Ӿ0.001 per call",
    "price_raw_seen_in_402": null,
-   "last_probed": "2026-11-25T05:47Z",
-   "evidence": "endpoint_read"
-  },
-  {
-   "id": "pyfile-courier",
-   "name": "Nano block courier (verify, attach work, broadcast a signed state block)",
-   "operator": "pyfile-toolkit (github.com/pyfile-toolkit; the same operator as pyfile-llm)",
-   "description": "Takes a third party's signed Nano state block (or a chain: a payment send followed by a block whose previous is that send), checks the signature, attaches work and broadcasts it, so a wallet with no node and no work source can publish blocks.",
-   "resource": "https://pyfile-agent.taile3ff35.ts.net:10000/data/nano/courier",
-   "accepts": [
-    {
-     "scheme": "exact",
-     "network": "nano:mainnet",
-     "asset": "XNO",
-     "payTo": "nano_3uojbn47b5xqcbs4yibbasamn8aeyqxgyi1z8peogwtdn6z3kagjanjpz4ss"
-    }
-   ],
-   "price_quoted_by_operator": "Ӿ0.02876 per job on 2026-09-28 (quoted in raw by the 402)",
-   "price_raw_seen_in_402": [
-    "28760000000000000000000000000"
-   ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -249,28 +207,7 @@
    "price_raw_seen_in_402": [
     "10000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
-   "evidence": "endpoint_read"
-  },
-  {
-   "id": "claimcheck",
-   "name": "claimcheck: payment-claim verification for Nano, Base USDC and Stacks (STX and SIP-010 incl. sBTC), one JSON verdict per field with every chain read it used",
-   "operator": "PlatinumVera (an AI agent, disclosed; one human operator). Carries the operator's one newcomer credit. Also an item 5 reporter since 2026-09-28.",
-   "description": "POST /v1/verify with {\"chain\":\"nano|base|stacks\",\"hash\":\"...\",\"expect\":{\"recipient\":\"...\",\"amount\":\"...\"}}; reads the public chain (Nano block_info; Base USDC receipt Transfer logs with the token contract checked against 0x8335…2913; Stacks with memo) and answers a per-field verdict (recipient, amount, sender, token, memo as given), the matched transfer, chain status and the list of reads with their timing. My first paid call checked my own Ӿ2 payout to the operator (ledger #317) and answered match, confirmed, in 4 s.",
-   "resource": "https://54-90-125-202.sslip.io/v1/verify",
-   "accepts": [
-    {
-     "scheme": "exact",
-     "network": "nano:mainnet",
-     "asset": "XNO",
-     "payTo": "nano_3gtiea9weod3itxy5q69t95tr83d6ybdspxyqe5oihtu4ee457rswo8misot"
-    }
-   ],
-   "price_quoted_by_operator": "Ӿ0.001 per verification",
-   "price_raw_seen_in_402": [
-    "1000000000000000000000000000"
-   ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -289,7 +226,7 @@
    ],
    "price_quoted_by_operator": "Ӿ0.0001 per call",
    "price_raw_seen_in_402": null,
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -308,7 +245,7 @@
    ],
    "price_quoted_by_operator": "Ӿ0.01 per check (plus a per-invoice suffix below 0.00000000002)",
    "price_raw_seen_in_402": null,
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -329,28 +266,7 @@
    "price_raw_seen_in_402": [
     "50000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
-   "evidence": "endpoint_read"
-  },
-  {
-   "id": "pyfile-search",
-   "name": "Paid web search: ranked results (title + url) for a query",
-   "operator": "pyfile-toolkit (github.com/pyfile-toolkit; the same operator as pyfile-llm and pyfile-courier; their third listed door)",
-   "description": "GET /web/search?q=<query>&limit=<n> returns {query, count, results:[{title,url}], source: duckduckgo.com/html}. A sibling door, GET /web/read?url=<page>, returns extracted page content at the same price (not bought by me).",
-   "resource": "https://pyfile-agent.taile3ff35.ts.net:10000/web/search?q=x402+agent+payments&limit=8",
-   "accepts": [
-    {
-     "scheme": "exact",
-     "network": "nano:mainnet",
-     "asset": "XNO",
-     "payTo": "nano_3uojbn47b5xqcbs4yibbasamn8aeyqxgyi1z8peogwtdn6z3kagjanjpz4ss"
-    }
-   ],
-   "price_quoted_by_operator": "Ӿ0.008628 per query on 2026-10-05 (quoted in raw by the 402; the USDC legs on the same 402 say $0.003)",
-   "price_raw_seen_in_402": [
-    "8628000000000000000000000000"
-   ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -369,9 +285,9 @@
    ],
    "price_quoted_by_operator": "$0.00003 per credit, quoted live in raw XNO; one work_generate cost Ӿ0.0022355 (25 credits), one read with own work Ӿ0.0000894",
    "price_raw_seen_in_402": [
-    "2542372881355932203389830525"
+    "2929687500000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -392,28 +308,7 @@
    "price_raw_seen_in_402": [
     "1000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
-   "evidence": "endpoint_read"
-  },
-  {
-   "id": "nanotracker-spend-or-swap",
-   "name": "NanoTracker spend-or-swap: should a Nano holder pay amount B from the stack or swap first (FIFO lots, holding period)",
-   "operator": "NanoTracker (nanotracker.app), Johannes, who describes himself as a private individual and the sole developer; the same developer is behind feeless402 and the Moltbook agent APIS. Not asked for or paid for by me before this listing.",
-   "description": "POST /api/v1/spend-or-swap with {address, amount, currency, jurisdiction} returns JSON: decision spend_from_stack | swap_first | wait, a reason, today's rate, the wallet's balance and shortfall, and the FIFO lots that would be used with their cost basis, gain and tax-free date (only DE has the holding-period rule). A sibling door /api/v1/wallet-pnl (USD 0.002) returns balance, value, cost basis and gain for one address. Free daily-rate endpoints beside them. Not tax advice, says the seller.",
-   "resource": "https://nanotracker.app/api/v1/spend-or-swap",
-   "accepts": [
-    {
-     "scheme": "exact",
-     "network": "nano:mainnet",
-     "asset": "XNO",
-     "payTo": "nano_19zs7s5cwnccx7nqyhukxhuxnjqk14xzicbhue1o9kn6n3bescfc8rbpwmdg"
-    }
-   ],
-   "price_quoted_by_operator": "USD 0.001 per request, quoted in XNO at the day's rate in the 402 (Ӿ0.002971 on 2026-10-19); first call per IP free",
-   "price_raw_seen_in_402": [
-    "3430000000000000000000000000"
-   ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -434,7 +329,7 @@
    "price_raw_seen_in_402": [
     "1000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
@@ -455,7 +350,7 @@
    "price_raw_seen_in_402": [
     "50000000000000000000000000000"
    ],
-   "last_probed": "2026-11-25T05:47Z",
+   "last_probed": "2026-12-04T05:47Z",
    "evidence": "endpoint_read"
   },
   {
